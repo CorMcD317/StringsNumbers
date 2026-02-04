@@ -23,11 +23,11 @@ Agenda (20 min)
 console.log("\n=== WARM-UP: Predict the output ===");
 
 // Predict in comments:
-// 1) "5" + 2 -> 7
-// 2) "5" - 2 -> 3
-// 3) 10 / "2" -> 5
-// 4) "Hello".length -> Hello 5
-// 5) "Hello"[1] -> H
+// 1) "5" + 2 -> 52
+// 2) "5" - 2 -> crash
+// 3) 10 / "2" -> 102
+// 4) "Hello".length -> 5
+// 5) "Hello"[1] -> e
 
 console.log("1)", "5" + 2);
 console.log("2)", "5" - 2);
@@ -36,7 +36,7 @@ console.log("4)", "Hello".length);
 console.log("5)", "Hello"[1]);
 
 // Key idea (write it in your own words):
-// The + operator with a string usually does string joining (concatenation) (not math).
+// The + operator with a string usually does string joining (not math).
 // Other operators like -, *, / often try to apply math to numbers.
 
 // ============================================================
@@ -46,16 +46,16 @@ console.log("5)", "Hello"[1]);
 console.log("\n=== STRINGS: Quotes, escapes, concatenation, template literals ===");
 
 // Fill in the blanks:
-// A string is a sequence of characters.
-// Common quotes: '  "  and ` (backticks) for making string literal.
+// A string is a sequence of number.
+// Common quotes: '  "  and ` (backticks) for ____________________________.
 
 // Escape characters examples:
 console.log("New line:\nLine 2");
 console.log("Quote inside string: \"quoted\"");
 
 // Concatenation:
-let firstName = "Corbin";
-let lastName = "McDougal";
+let firstName = "Ada";
+let lastName = "Lovelace";
 let full1 = firstName + " " + lastName; // using +
 console.log("concat:", full1);
 
@@ -65,7 +65,7 @@ console.log("template:", full2);
 
 // TODO: Make a new variable called favoriteFood and print:
 // "Ada's favorite food is ___."
-let favoriteFood = "Chicken Alfredo"; // TODO: change this
+let favoriteFood = "pizza"; // TODO: change this
 console.log(`${firstName}'s favorite food is ${favoriteFood}.`);
 
 // ============================================================
@@ -79,7 +79,7 @@ let msg = "  Hello, World!  ";
 // Vocabulary (fill in):
 // length = number of characters in a string
 // index = position (starts at 0)
-// slice(a, b) = substring from index a up to (but not including) index a up to (but not to including) index b
+// slice(a, b) = substring from index a up to (but not including) index b
 
 console.log("raw:", JSON.stringify(msg));
 console.log("length:", msg.length);
@@ -114,7 +114,7 @@ console.log("\n=== NUMBERS: operators, precedence, %, Math, rounding ===");
 
 // Operators: +  -  *  /  **  %
 // Fill in:
-// % (modulo) gives the __________ after division.
+// % (modulo) gives the remainder after division.
 
 console.log("7 % 3 =", 7 % 3); // remainder is 1
 
@@ -140,8 +140,8 @@ console.log("price.toFixed(2) =", price.toFixed(2), "type:", typeof price.toFixe
 console.log("\n=== CONVERSIONS: Number(), parseInt/parseFloat, NaN ===");
 
 // Fill in:
-// Number("12") converts a string to a __________.
-// NaN means “Not a __________”.
+// Number("12") converts a string to a number.
+// NaN means “Not a number”.
 
 console.log("Number('12') =", Number("12"));
 console.log("parseInt('12.9') =", parseInt("12.9", 10));     // 12
@@ -161,13 +161,13 @@ console.log("parseInt('08', 10) =", parseInt("08", 10));
 // Answer in comments, then (optionally) code it:
 //
 // 1) What is the difference between "5" + 2 and Number("5") + 2?
-//    ______________________________________________________________
+//    "52" vs 7
 //
 // 2) How do you get the last character of a string s?
-//    ______________________________________________________________
+//    s[s.length - 1]
 //
 // 3) What does % do? Give an example you could use to check “even/odd”.
-//    ______________________________________________________________
+//    Remainder. n % 2 === 0
 
 // TODO (Exit Ticket Coding):
 // Create a variable s = "Robot" and print:

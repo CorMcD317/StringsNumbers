@@ -1,7 +1,7 @@
 /*
 WEB_U1B2 — JavaScript Strings + Numbers
 Pair Programming Lab: Strings & Numbers Boot Camp (NO FUNCTIONS YET)
-Names: Corbin,  Richard,  Nery
+Names: ______________________  ______________________  (______________________)
 
 Instructions:
 - Complete each TODO (no functions in this lab).
@@ -34,26 +34,26 @@ console.log("\n=== WEB_U1B2 Pair Lab: Strings & Numbers (No Functions) ===\n");
 console.log("\n=== PART A: Strings ===\n");
 
 // TODO A1: Create a variable called firstName (string). Use your first name.
-let firstName = "Corbin"; // TODO
+let firstName = "Owen"; // TODO
 
 // TODO A2: Create a variable called lastName (string). Use your last name.
-let lastName = "McDougal"; // TODO
+let lastName = "Peoples"; // TODO
 
 // TODO A3: Create fullName using concatenation (+) with a space between.
-let fullName = firstName + " " + lastName; // TODO
+let fullName = firstName + lastName ; // TODO
 
 // TODO A4: Print: Full name: <fullName>
-console.log(fullName); // TODO
+console.log("Full name:" + fullName ); // TODO
 
 // TODO A5: Print: Length: <number of characters in fullName>
-console.log(fullName.length); // TODO
+console.log("Length:" + fullName.length); // TODO
 
 // TODO A6: Print: First char: <first character of fullName>
-console.log(fullName[0]); // TODO
+console.log("First char:" + fullName[0]); // TODO
 
 // TODO A7: Print: Last char: <last character of fullName>
 // Hint: last index is fullName.length - 1
-console.log(fullName[13]); // TODO
+console.log("Last char:"+ fullName.length); // TODO
 
 /*
 EXPECTED OUTPUT (your name will differ):
@@ -71,31 +71,30 @@ console.log("\n=== PART B: Clean + Search ===\n");
 
 // TODO B1: Set messyUsername to a string with extra spaces AND mixed case.
 // Example: "   NiCK Armstrong   "
-let messyUsername = ""; // TODO
+let messyUsername = "OwEN PEoPles"; // TODO
 
 // TODO B2: Create cleanUsername by trimming spaces and lowercasing.
 // Hint: messyUsername.trim().toLowerCase()
-let cleanUsername = ""; // TODO
+let cleanUsername = messyUsername.trim().toLowerCase(); // TODO
 
 // TODO B3: Replace spaces inside the username with underscores.
 // Hint: .replaceAll(" ", "_")
-cleanUsername = ""; // TODO
+cleanUsername = cleanUsername.replaceAll(" ", "_"); // TODO
 
 // TODO B4: Print: Clean username: <cleanUsername>
-console.log(""); // TODO
+console.log("Clean username:" + cleanUsername);  // TODO
 
 // TODO B5: Print: Includes 'nick': <true/false>
-// Hint: cleanUsername.includes("nick")
-console.log(""); // TODO
+console.log("Includes 'nick':" + cleanUsername.includes('nick'));
 
 // TODO B6: Create a variable domain set to "school.edu"
-let domain = ""; // TODO
+let domain = "school.edu"; // TODO
 
 // TODO B7: Create email = "<cleanUsername>@<domain>" using a template literal
-let email = ""; // TODO
+let email = `${cleanUsername}@${domain}`; // TODO
 
 // TODO B8: Print: Email: <email>
-console.log(""); // TODO
+console.log("Email:" + email ); // TODO
 
 /*
 EXPECTED OUTPUT (if messyUsername was "   NiCK Armstrong   "):
@@ -111,32 +110,33 @@ Email: nick_armstrong@school.edu
 console.log("\n=== PART C: Numbers ===\n");
 
 // TODO C1: Create price (number) and quantity (number)
-let price = 0;    // TODO
-let quantity = 0; // TODO
+let price = 200;    // TODO
+let quantity = 5; // TODO
 
 // TODO C2: Compute cost = price * quantity
-let cost = 0; // TODO
+let cost = price * quantity ; // TODO
 
 // TODO C3: Print: Cost raw: <cost>
-console.log(""); // TODO
+console.log("Cost raw:" + cost); // TODO
 
 // TODO C4: Print: Cost rounded: <cost to 2 decimals>
 // Hint: cost.toFixed(2)
-console.log(""); // TODO
+console.log("Cost rounded:" + cost.toFixed(2) ); // TODO
 
 // TODO C5: Compute quantityIsEven (boolean) using modulo (%)
 // Hint: (quantity % 2) === 0
-let quantityIsEven = false; // TODO
+let quantityIsEven = false; (quantity % 2) === 0 // TODO
 
 // TODO C6: Print: Quantity is even: <true/false>
-console.log(""); // TODO
+console.log("Quantity is even?" + true/false ); // TODO
 
 // TODO C7: Create rand1to10 = random integer 1..10 inclusive
 // Hint: Math.floor(Math.random() * 10) + 1
-let rand1to10 = 0; // TODO
+let rand1to10 = Math.floor(Math.random() * 10) + 1; // TODO
 
 // TODO C8: Print: Random 1-10: <rand1to10>
-console.log(""); // TODO
+console.log("Print: Random 1-10" + rand1to10 ); // TODO
+
 
 /*
 EXPECTED OUTPUT (random will differ):
@@ -155,36 +155,35 @@ Random 1-10: <some number 1..10>
 console.log("\n=== PART D: Conversions + NaN ===\n");
 
 // TODO D1: Create three “input” strings:
-let inputA = ""; // TODO example: "12"
-let inputB = ""; // TODO example: "3.5"
-let inputC = ""; // TODO example: "nope"
+let inputA = "16";   // example: "12"
+let inputB = "6.7";  // example: "3.5"
+let inputC = "yuh";  // example: "nope"
 
 // TODO D2: Convert inputA and inputB into numbers using Number()
-let numA = 0; // TODO
-let numB = 0; // TODO
+let numA = Number(inputA); // TODO
+let numB = Number(inputB); // TODO
 
-// TODO D3: Print: A + B = <sum>
-console.log(""); // TODO
+// TODO D3: Calculate sum and print
+let sum = numA + numB;
+console.log("A + B = " + sum); // TODO
 
-// TODO D4: Convert inputC into a number (it might become NaN)
-let numC = 0; // TODO
+// TODO D4: Convert inputC into a number (might become NaN)
+let numC = Number(inputC); // TODO
 
-// TODO D5: Print: C as number: <numC>
-console.log(""); // TODO
+// TODO D5: Print: C as number
+console.log("C as number: " + numC); // TODO
 
-// TODO D6: Create cIsNaN using Number.isNaN(numC)
-let cIsNaN = false; // TODO
+// TODO D6: Create cIsNaN
+let cIsNaN = Number.isNaN(numC); // TODO
 
-// TODO D7: Print: C is NaN: <true/false>
-console.log(""); // TODO
+// TODO D7: Print: C is NaN
+console.log("C is NaN: " + cIsNaN); // TODO
 
-// TODO D8: Create safeC
-// If cIsNaN is true, safeC should be 0. Otherwise safeC should be numC.
-// Hint: use the ternary operator: condition ? valueIfTrue : valueIfFalse
-let safeC = 0; // TODO
+// TODO D8: Create safeC using ternary
+let safeC = cIsNaN ? 0 : numC; // TODO
 
-// TODO D9: Print: safeC: <safeC>
-console.log(""); // TODO
+// TODO D9: Print safeC
+console.log("safeC: " + safeC); // TODO
 
 /*
 EXPECTED OUTPUT (if inputA="12", inputB="3.5", inputC="nope"):
@@ -201,24 +200,24 @@ safeC: 0
 console.log("\n=== PART E: Mini Receipt ===\n");
 
 // TODO E1: Create item1Name (string) and item1Price (number)
-let item1Name = ""; // TODO
-let item1Price = 0; // TODO
+let item1Name = "Chocolate Milk"; // TODO
+let item1Price = 20; // TODO
 
 // TODO E2: Create item2Name (string) and item2Price (number)
-let item2Name = ""; // TODO
-let item2Price = 0; // TODO
+let item2Name = "Chocolate"; // TODO
+let item2Price = 10; // TODO
 
 // TODO E3: Create taxRate (number). Example: 0.07
-let taxRate = 0; // TODO
+let taxRate = 0.05; // TODO
 
 // TODO E4: Compute subtotal (add the two prices)
-let subtotal = 0; // TODO
+let subtotal = item1Price + item2Price; // TODO
 
 // TODO E5: Compute taxAmount = subtotal * taxRate
-let taxAmount = 0; // TODO
+let taxAmount = subtotal * taxRate; // TODO
 
 // TODO E6: Compute total = subtotal + taxAmount
-let total = 0; // TODO
+let total = subtotal + taxAmount ; // TODO
 
 // TODO E7: Print the receipt exactly in this format:
 //
@@ -234,28 +233,28 @@ let total = 0; // TODO
 // - Use template literals: `text ${variable} more text`
 //
 // TODO E7a: Print "Receipt"
-console.log(""); // TODO
+console.log("Receipt:"); // TODO
 
 // TODO E7b: Print item 1 line (use item1Name and item1Price.toFixed(2))
-console.log(""); // TODO
+console.log("Item" + item1Name, item1Price.toFixed(2) ); // TODO
 
 // TODO E7c: Print item 2 line
-console.log(""); // TODO
+console.log("Item" + item2Name, item2Price.toFixed(2)); // TODO
 
 // TODO E7d: Print subtotal line
-console.log(""); // TODO
+console.log("Subtotal:") + subtotal; // TODO
 
 // TODO E7e: Print tax line
-console.log(""); // TODO
+console.log("Tax:" + taxAmount); // TODO
 
 // TODO E7f: Print total line
-console.log(""); // TODO
+console.log("Total" + total); // TODO
 
 // ============================================================
 // 37–40 min: CLEAN UP + REFLECTION (comments)
 // ============================================================
 //
-// TODO REFLECTION 1: One string method you used today: ____________________________
-// TODO REFLECTION 2: One number concept you used today (%, rounding, conversion, etc.): ____________________________
+// TODO REFLECTION 1: One string method you used today: boolean
+// TODO REFLECTION 2: One number concept you used today (%, rounding, conversion, etc.): conversion
 //
 // TODO SUBMISSION: Add both names at the top, push to GitHub, submit on Canvas.
